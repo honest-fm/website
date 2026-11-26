@@ -1,0 +1,348 @@
+<!doctype html>
+<html lang="gu">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>વ્હીકલ ટેક્સ સેવા — રોડ ટેક્સ અને બોર્ડર ટેક્સ | હોનેસ્ટ એન્ટરપ્રાઇઝ</title>
+<meta name="description" content="કોમર્શિયલ વાહનોના રોડ ટેક્સ અને બોર્ડર ટેક્સ ભરવાની સેવા. ગાડી નંબર WhatsApp પર મોકલો, રસીદ થોડી વારમાં મળે. ખાનગી સેવા, સરકારી વિભાગ નથી.">
+<meta property="og:title" content="વ્હીકલ ટેક્સ સેવા — હોનેસ્ટ એન્ટરપ્રાઇઝ">
+<meta property="og:description" content="રોડ ટેક્સ અને બોર્ડર ટેક્સ, ચેક પોસ્ટ પર જાઓ વગર.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b6e5b'/%3E%3Crect x='12' y='24' width='28' height='16' rx='2' fill='white'/%3E%3Crect x='40' y='29' width='12' height='11' rx='2' fill='white'/%3E%3Ccircle cx='20' cy='44' r='5' fill='white'/%3E%3Ccircle cx='45' cy='44' r='5' fill='white'/%3E%3C/svg%3E">
+<style>
+  :root{
+    --brand:#0b6e5b; --brand-dark:#07503f; --accent:#f2a63b;
+    --ink:#15211d; --muted:#5d6f68; --line:#e3e8e5; --bg:#f6f7f5; --card:#fff;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;font-family:"Noto Sans Gujarati",system-ui,"Segoe UI",Roboto,sans-serif;
+       color:var(--ink);background:var(--bg);line-height:1.65;-webkit-font-smoothing:antialiased}
+  a{color:var(--brand)}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 18px}
+  header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.94);
+         backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+  .bar{display:flex;align-items:center;gap:14px;padding:10px 0}
+  .logo{display:flex;align-items:center;gap:9px;font-weight:800;font-size:15px;text-decoration:none;color:var(--ink)}
+  .logo .mark{width:34px;height:34px;border-radius:9px;background:var(--brand);display:grid;place-items:center}
+  nav{margin-left:auto;display:flex;gap:16px;align-items:center}
+  nav a{font-size:13px;text-decoration:none;color:var(--muted);font-weight:600}
+  nav a:hover{color:var(--brand)}
+  .lang{border:1px solid var(--line);background:#fff;border-radius:20px;padding:5px 12px;
+        font:inherit;font-size:12px;font-weight:700;cursor:pointer;color:var(--brand)}
+  .hero{padding:44px 0 34px;background:
+        radial-gradient(900px 380px at 82% -10%, #dff0ea 0%, transparent 60%),
+        linear-gradient(180deg,#fff 0%, var(--bg) 100%)}
+  h1{font-size:30px;line-height:1.3;margin:0 0 12px;letter-spacing:-.01em}
+  .lead{font-size:16px;color:#33443e;margin:0 0 22px;max-width:44ch}
+  .cta{display:flex;gap:10px;flex-wrap:wrap}
+  .btn{display:inline-flex;align-items:center;gap:8px;text-decoration:none;font-weight:700;
+       font-size:15px;padding:13px 20px;border-radius:12px;border:1px solid transparent}
+  .btn-primary{background:var(--brand);color:#fff}
+  .btn-primary:hover{background:var(--brand-dark)}
+  .btn-wa{background:#1faa53;color:#fff}
+  .btn-wa:hover{background:#178a43}
+  .btn-ghost{background:#fff;color:var(--ink);border-color:var(--line)}
+  .btn[aria-disabled="true"]{opacity:.55;cursor:not-allowed}
+  .note{margin-top:14px;font-size:12.5px;color:var(--muted)}
+  .strip{background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 16px;
+         display:flex;gap:18px;flex-wrap:wrap;font-size:13px;margin-top:26px}
+  .strip b{display:block;font-size:12px;color:var(--muted);font-weight:700;letter-spacing:.02em}
+  section{padding:38px 0}
+  h2{font-size:21px;margin:0 0 6px}
+  .sub{color:var(--muted);font-size:14px;margin:0 0 22px}
+  .grid{display:grid;gap:14px}
+  .steps{grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px}
+  .step-no{width:26px;height:26px;border-radius:50%;background:#e2f4ee;color:var(--brand);
+           font-weight:800;font-size:13px;display:grid;place-items:center;margin-bottom:10px}
+  .card h3{margin:0 0 6px;font-size:15.5px}
+  .card p{margin:0;font-size:13.5px;color:#3c4d47}
+  .chips{display:flex;gap:8px;flex-wrap:wrap}
+  .chip{background:#fff;border:1px solid var(--line);border-radius:999px;padding:8px 14px;font-size:13px;font-weight:600}
+  table{width:100%;border-collapse:collapse;background:#fff;border:1px solid var(--line);
+        border-radius:14px;overflow:hidden;font-size:14px}
+  th,td{text-align:left;padding:12px 14px;border-bottom:1px solid var(--line)}
+  th{font-size:11.5px;text-transform:uppercase;letter-spacing:.05em;color:var(--muted);background:#fafcfb}
+  tr:last-child td{border-bottom:0}
+  td.money{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+  .warn{background:#fdf1de;border:1px solid #f0d9ae;border-radius:12px;padding:14px 16px;font-size:13.5px}
+  details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin-bottom:10px}
+  summary{cursor:pointer;font-weight:700;font-size:14px}
+  details p{margin:10px 0 0;font-size:13.5px;color:#3c4d47}
+  .contact{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+  .contact a{text-decoration:none;font-weight:700}
+  .kv{font-size:13.5px;margin:0 0 8px;color:#3c4d47}
+  .kv span{display:block;font-size:11.5px;color:var(--muted);font-weight:700;letter-spacing:.03em}
+  footer{background:#0d1b17;color:#c9d8d3;padding:30px 0 26px;font-size:13px}
+  footer a{color:#9fd6c8;text-decoration:none}
+  footer .row{display:flex;gap:18px;flex-wrap:wrap;justify-content:space-between}
+  footer .links{display:flex;gap:16px;flex-wrap:wrap}
+  footer .fine{font-size:11.5px;color:#8ba39c;margin-top:16px;line-height:1.6}
+  [hidden]{display:none!important}
+  @media (min-width:760px){ h1{font-size:38px} .lead{font-size:17px} }
+  /* on phones keep only the logo and the language button, the page is short enough */
+  @media (max-width:620px){
+    nav a{display:none}
+    .strip{flex-direction:column;gap:12px}
+    .btn{flex:1 1 100%;justify-content:center}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap bar">
+    <a class="logo" href="#top">
+      <span class="mark">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <rect x="2" y="8" width="12" height="7" rx="1" fill="#fff"/>
+          <rect x="14" y="10" width="6" height="5" rx="1" fill="#fff"/>
+          <circle cx="6" cy="17" r="2" fill="#fff"/><circle cx="17" cy="17" r="2" fill="#fff"/>
+        </svg>
+      </span>
+      <span data-gu="હોનેસ્ટ એન્ટરપ્રાઇઝ" data-en="Honest Enterprise">હોનેસ્ટ એન્ટરપ્રાઇઝ</span>
+    </a>
+    <nav>
+      <a href="#how" data-gu="કેવી રીતે" data-en="How it works">કેવી રીતે</a>
+      <a href="#fees" data-gu="ફી" data-en="Fees">ફી</a>
+      <a href="#contact" data-gu="સંપર્ક" data-en="Contact">સંપર્ક</a>
+      <button class="lang" id="langBtn" type="button">EN</button>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="wrap">
+      <h1 data-gu="રોડ ટેક્સ અને બોર્ડર ટેક્સ — ચેક પોસ્ટ પર જાઓ વગર"
+          data-en="Road tax and border tax — without going to the check post">
+        રોડ ટેક્સ અને બોર્ડર ટેક્સ — ચેક પોસ્ટ પર જાઓ વગર
+      </h1>
+      <p class="lead"
+         data-gu="ગાડી નંબર અને રાજ્ય WhatsApp પર મોકલો. અમારો ઓપરેટર રાજ્યના સરકારી પોર્ટલ પર ટેક્સ ભરે અને સરકારી રસીદ તમને WhatsApp પર મોકલે."
+         data-en="Send your vehicle number and state on WhatsApp. Our operator files the tax on the official state portal and sends you the government receipt on WhatsApp.">
+        ગાડી નંબર અને રાજ્ય WhatsApp પર મોકલો. અમારો ઓપરેટર રાજ્યના સરકારી પોર્ટલ પર ટેક્સ ભરે અને સરકારી રસીદ તમને WhatsApp પર મોકલે.
+      </p>
+      <div class="cta">
+        <a class="btn btn-wa" href="https://wa.me/919510778551?text=%E0%AA%97%E0%AA%BE%E0%AA%A1%E0%AB%80%20%E0%AA%A8%E0%AA%82%E0%AA%AC%E0%AA%B0%20%E0%AA%AE%E0%AB%8B%E0%AA%95%E0%AA%B2%E0%AB%8B" target="_blank" rel="noopener">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.5 15.2L2 22l4.9-1.4A10 10 0 1 0 12 2Zm0 18a8 8 0 0 1-4.1-1.1l-.3-.2-2.9.8.8-2.8-.2-.3A8 8 0 1 1 12 20Z"/><path d="M8.5 7.8c-.2 0-.5.1-.7.4-.3.3-.9 1-.9 2.1s.9 2.3 1 2.4c.1.2 1.7 2.8 4.3 3.7 2.1.7 2.6.6 3 .6.5 0 1.6-.6 1.8-1.2.2-.6.2-1.1.2-1.2 0-.1-.2-.2-.4-.3l-1.5-.7c-.2-.1-.4-.1-.5.1l-.7.9c-.1.2-.3.2-.5.1-.2-.1-.9-.3-1.7-1a6.4 6.4 0 0 1-1.2-1.5c-.1-.2 0-.3.1-.4l.4-.5c.1-.2.1-.3 0-.5l-.7-1.6c-.1-.3-.3-.3-.4-.3Z"/></svg>
+          <span data-gu="WhatsApp પર ઓર્ડર કરો" data-en="Order on WhatsApp">WhatsApp પર ઓર્ડર કરો</span>
+        </a>
+        <a class="btn btn-primary" href="tel:+919510778551">
+          <span data-gu="કૉલ કરો: 95107 78551" data-en="Call: 95107 78551">કૉલ કરો: 95107 78551</span>
+        </a>
+        <a class="btn btn-ghost" href="#app" aria-disabled="true" onclick="return false">
+          <span data-gu="App — ટૂંક સમયમાં" data-en="App — coming soon">App — ટૂંક સમયમાં</span>
+        </a>
+      </div>
+      <p class="note"
+         data-gu="અમે ખાનગી સેવા છીએ. અમે સરકારી વિભાગ નથી અને આ સાઇટ કોઈ સરકારી સંસ્થાને રજૂ કરતી નથી. સરકારી રસીદ પરિવહન વિભાગ આપે છે, જે અમે તમને મોકલીએ છીએ."
+         data-en="We are a private service. We are not a government department and this site does not represent any government entity. The government receipt is issued by the transport department and forwarded to you.">
+        અમે ખાનગી સેવા છીએ. અમે સરકારી વિભાગ નથી અને આ સાઇટ કોઈ સરકારી સંસ્થાને રજૂ કરતી નથી. સરકારી રસીદ પરિવહન વિભાગ આપે છે, જે અમે તમને મોકલીએ છીએ.
+      </p>
+
+      <div class="strip">
+        <div><b data-gu="સેવા" data-en="Service">સેવા</b><span data-gu="રોડ ટેક્સ · બોર્ડર ટેક્સ · ટેમ્પ પરમિટ" data-en="Road tax · Border tax · Temp permit">રોડ ટેક્સ · બોર્ડર ટેક્સ · ટેમ્પ પરમિટ</span></div>
+        <div><b data-gu="સમય" data-en="Time">સમય</b><span data-gu="સામાન્ય રીતે 20-60 મિનિટ" data-en="Usually 20-60 minutes">સામાન્ય રીતે 20-60 મિનિટ</span></div>
+        <div><b data-gu="GSTIN" data-en="GSTIN">GSTIN</b><span>24ALKPM4672P1ZF</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="how">
+    <div class="wrap">
+      <h2 data-gu="કેવી રીતે કામ થાય છે" data-en="How it works">કેવી રીતે કામ થાય છે</h2>
+      <p class="sub" data-gu="ત્રણ પગલાં. ગાડી ઊભી રાખવાની જરૂર નહીં." data-en="Three steps. You do not need to stop your vehicle.">ત્રણ પગલાં. ગાડી ઊભી રાખવાની જરૂર નહીં.</p>
+      <div class="grid steps">
+        <div class="card">
+          <div class="step-no">1</div>
+          <h3 data-gu="વિગત મોકલો" data-en="Send the details">વિગત મોકલો</h3>
+          <p data-gu="ગાડી નંબર, કયું રાજ્ય, કેટલા દિવસ અને ટેક્સનો પ્રકાર — WhatsApp પર." data-en="Vehicle number, state, number of days and tax type — on WhatsApp.">ગાડી નંબર, કયું રાજ્ય, કેટલા દિવસ અને ટેક્સનો પ્રકાર — WhatsApp પર.</p>
+        </div>
+        <div class="card">
+          <div class="step-no">2</div>
+          <h3 data-gu="રકમ ચૂકવો" data-en="Pay the amount">રકમ ચૂકવો</h3>
+          <p data-gu="અમે સરકારી ટેક્સ + સેવા ફી + GST ની પૂરી રકમ બતાવીશું. UPI થી ચૂકવો, સ્ક્રીનશોટ મોકલો." data-en="We show the full amount: government tax + service fee + GST. Pay by UPI and send the screenshot.">અમે સરકારી ટેક્સ + સેવા ફી + GST ની પૂરી રકમ બતાવીશું. UPI થી ચૂકવો, સ્ક્રીનશોટ મોકલો.</p>
+        </div>
+        <div class="card">
+          <div class="step-no">3</div>
+          <h3 data-gu="રસીદ મેળવો" data-en="Get the receipt">રસીદ મેળવો</h3>
+          <p data-gu="ઓપરેટર પોર્ટલ પર ટેક્સ ભરે, સરકારી રસીદ અને અમારું ઇન્વોઇસ WhatsApp પર આવે." data-en="The operator files the tax; the government receipt and our invoice reach you on WhatsApp.">ઓપરેટર પોર્ટલ પર ટેક્સ ભરે, સરકારી રસીદ અને અમારું ઇન્વોઇસ WhatsApp પર આવે.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="fees" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap">
+      <h2 data-gu="ફી કેવી રીતે ગણાય" data-en="How the fee is calculated">ફી કેવી રીતે ગણાય</h2>
+      <p class="sub" data-gu="કોઈ છૂપો ચાર્જ નથી. ચૂકવતાં પહેલાં પૂરી રકમ દેખાય છે." data-en="No hidden charges. You see the full amount before you pay.">કોઈ છૂપો ચાર્જ નથી. ચૂકવતાં પહેલાં પૂરી રકમ દેખાય છે.</p>
+      <table>
+        <thead>
+          <tr>
+            <th data-gu="શું" data-en="Item">શું</th>
+            <th data-gu="કેટલું" data-en="Amount">કેટલું</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td data-gu="સરકારી ટેક્સ (રાજ્ય અને ગાડી પ્રમાણે)" data-en="Government tax (by state and vehicle)">સરકારી ટેક્સ (રાજ્ય અને ગાડી પ્રમાણે)</td>
+            <td class="money" data-gu="પોર્ટલની રકમ" data-en="As per portal">પોર્ટલની રકમ</td>
+          </tr>
+          <tr>
+            <td data-gu="અમારી સેવા ફી" data-en="Our service fee">અમારી સેવા ફી</td>
+            <td class="money">₹199 <span class="muted" style="font-size:12px" data-gu="થી શરૂ" data-en="onwards">થી શરૂ</span></td>
+          </tr>
+          <tr>
+            <td data-gu="GST (ફક્ત સેવા ફી પર 18%)" data-en="GST (18% on the service fee only)">GST (ફક્ત સેવા ફી પર 18%)</td>
+            <td class="money">18%</td>
+          </tr>
+          <tr>
+            <td><b data-gu="કુલ" data-en="Total">કુલ</b></td>
+            <td class="money"><b data-gu="ચૂકવતાં પહેલાં બતાવાય" data-en="Shown before you pay">ચૂકવતાં પહેલાં બતાવાય</b></td>
+          </tr>
+        </tbody>
+      </table>
+      <p class="note" data-gu="સેવા ફી રાજ્ય અને ગાડીના પ્રકાર પ્રમાણે થોડી બદલાય છે. ચૂકવણી પહેલાં ચોક્કસ રકમ જણાવાય છે. ટેક્સ ભરાય નહીં તો પૂરા પૈસા પાછા — વિગત રિફંડ પોલિસીમાં."
+         data-en="The service fee varies slightly by state and vehicle type. The exact amount is confirmed before you pay. Full refund if the tax is not filed — see the refund policy.">
+        સેવા ફી રાજ્ય અને ગાડીના પ્રકાર પ્રમાણે થોડી બદલાય છે. ચૂકવણી પહેલાં ચોક્કસ રકમ જણાવાય છે. ટેક્સ ભરાય નહીં તો પૂરા પૈસા પાછા — વિગત રિફંડ પોલિસીમાં.
+      </p>
+      <div class="chips" style="margin-top:18px">
+        <span class="chip" data-gu="બોર્ડર ટેક્સ" data-en="Border tax">બોર્ડર ટેક્સ</span>
+        <span class="chip" data-gu="રોડ ટેક્સ" data-en="Road tax">રોડ ટેક્સ</span>
+        <span class="chip" data-gu="ટેમ્પરરી પરમિટ" data-en="Temporary permit">ટેમ્પરરી પરમિટ</span>
+        <span class="chip" data-gu="ગ્રીન ટેક્સ" data-en="Green tax">ગ્રીન ટેક્સ</span>
+        <span class="chip" data-gu="અન્ય રાજ્ય લેવી" data-en="Other state levies">અન્ય રાજ્ય લેવી</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="app">
+    <div class="wrap">
+      <div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(280px,1fr))">
+        <div>
+          <h2 data-gu="મોબાઇલ App" data-en="Mobile app">મોબાઇલ App</h2>
+          <p class="sub" data-gu="App થી ઓર્ડર કરો, સ્થિતિ જુઓ, રસીદ ડાઉનલોડ કરો. ગુજરાતી, હિન્દી અને English માં."
+             data-en="Order, track the status and download the receipt. In Gujarati, Hindi and English.">
+            App થી ઓર્ડર કરો, સ્થિતિ જુઓ, રસીદ ડાઉનલોડ કરો. ગુજરાતી, હિન્દી અને English માં.
+          </p>
+          <p class="warn" data-gu="App હજી Play Store પર નથી. ત્યાં સુધી WhatsApp પર ઓર્ડર કરો — એ જ રીતે કામ થશે."
+             data-en="The app is not on the Play Store yet. Until then, order on WhatsApp — it works the same way.">
+            App હજી Play Store પર નથી. ત્યાં સુધી WhatsApp પર ઓર્ડર કરો — એ જ રીતે કામ થશે.
+          </p>
+        </div>
+        <div class="card">
+          <h3 style="margin-bottom:10px" data-gu="અમે કઈ સેવા આપીએ છીએ" data-en="What we do">અમે કઈ સેવા આપીએ છીએ</h3>
+          <ul style="margin:0;padding-left:18px;font-size:13.5px;color:#3c4d47">
+            <li data-gu="કોમર્શિયલ વાહનોના રાજ્ય ટેક્સ ભરવા" data-en="Filing state taxes for commercial vehicles">કોમર્શિયલ વાહનોના રાજ્ય ટેક્સ ભરવા</li>
+            <li data-gu="સરકારી રસીદ અને અમારું GST ઇન્વોઇસ" data-en="Government receipt plus our GST invoice">સરકારી રસીદ અને અમારું GST ઇન્વોઇસ</li>
+            <li data-gu="WhatsApp પર સ્થિતિની જાણ" data-en="Status updates on WhatsApp">WhatsApp પર સ્થિતિની જાણ</li>
+            <li data-gu="ટેક્સ ન ભરાય તો પૂરા પૈસા પાછા" data-en="Full refund if the tax is not filed">ટેક્સ ન ભરાય તો પૂરા પૈસા પાછા</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" style="background:#fff;border-top:1px solid var(--line)">
+    <div class="wrap">
+      <h2 data-gu="સામાન્ય સવાલો" data-en="Common questions">સામાન્ય સવાલો</h2>
+      <div style="margin-top:18px">
+        <details>
+          <summary data-gu="કેટલો સમય લાગે છે?" data-en="How long does it take?">કેટલો સમય લાગે છે?</summary>
+          <p data-gu="કામકાજના સમયમાં સામાન્ય રીતે 20 થી 60 મિનિટ. રાત્રે કે પોર્ટલ બંધ હોય ત્યારે વધુ સમય લાગી શકે — અમે જણાવી દઈશું."
+             data-en="Usually 20 to 60 minutes during working hours. It can take longer at night or when the portal is down — we will tell you.">
+            કામકાજના સમયમાં સામાન્ય રીતે 20 થી 60 મિનિટ. રાત્રે કે પોર્ટલ બંધ હોય ત્યારે વધુ સમય લાગી શકે — અમે જણાવી દઈશું.
+          </p>
+        </details>
+        <details>
+          <summary data-gu="તમે સરકારી ઓફિસ છો?" data-en="Are you a government office?">તમે સરકારી ઓફિસ છો?</summary>
+          <p data-gu="ના. અમે ખાનગી સેવા છીએ. ટેક્સ રાજ્યના સરકારી પોર્ટલ પર જ ભરાય છે અને રસીદ પરિવહન વિભાગ આપે છે. અમે ફક્ત તમારા વતી ફાઇલ કરીએ છીએ."
+             data-en="No. We are a private service. The tax is filed on the official state portal and the receipt is issued by the transport department. We only file it for you.">
+            ના. અમે ખાનગી સેવા છીએ. ટેક્સ રાજ્યના સરકારી પોર્ટલ પર જ ભરાય છે અને રસીદ પરિવહન વિભાગ આપે છે. અમે ફક્ત તમારા વતી ફાઇલ કરીએ છીએ.
+          </p>
+        </details>
+        <details>
+          <summary data-gu="પૈસા કેવી રીતે ચૂકવવા?" data-en="How do I pay?">પૈસા કેવી રીતે ચૂકવવા?</summary>
+          <p data-gu="UPI થી. ચૂકવ્યા પછી સ્ક્રીનશોટ અને UPI રેફરન્સ નંબર WhatsApp પર મોકલો. અમે ચકાસીને ઓર્ડર શરૂ કરીએ."
+             data-en="By UPI. After paying, send the screenshot and the UPI reference number on WhatsApp. We verify it and start the order.">
+            UPI થી. ચૂકવ્યા પછી સ્ક્રીનશોટ અને UPI રેફરન્સ નંબર WhatsApp પર મોકલો. અમે ચકાસીને ઓર્ડર શરૂ કરીએ.
+          </p>
+        </details>
+        <details>
+          <summary data-gu="ટેક્સ ન ભરાય તો?" data-en="What if the tax is not filed?">ટેક્સ ન ભરાય તો?</summary>
+          <p data-gu="પૂરા પૈસા પાછા — સેવા ફી સહિત. 5 થી 7 કામકાજના દિવસમાં તમારા જ UPI/બેંક ખાતામાં આવી જશે."
+             data-en="Full refund including the service fee, back to the same UPI/bank account within 5 to 7 working days.">
+            પૂરા પૈસા પાછા — સેવા ફી સહિત. 5 થી 7 કામકાજના દિવસમાં તમારા જ UPI/બેંક ખાતામાં આવી જશે.
+          </p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <h2 data-gu="સંપર્ક" data-en="Contact">સંપર્ક</h2>
+      <p class="sub" data-gu="રોજ સવારે 9 થી રાત્રે 9" data-en="Every day, 9 am to 9 pm">રોજ સવારે 9 થી રાત્રે 9</p>
+      <div class="contact">
+        <div class="card">
+          <p class="kv"><span data-gu="ફોન / WhatsApp" data-en="Phone / WhatsApp">ફોન / WhatsApp</span>
+            <a href="tel:+919510778551">+91 95107 78551</a></p>
+          <p class="kv"><span data-gu="WhatsApp પર લખો" data-en="Message on WhatsApp">WhatsApp પર લખો</span>
+            <a href="https://wa.me/919510778551" target="_blank" rel="noopener">wa.me/919510778551</a></p>
+          <p class="kv"><span data-gu="ઈમેલ" data-en="Email">ઈમેલ</span>
+            <a href="mailto:honestenterprise32@gmail.com">honestenterprise32@gmail.com</a></p>
+        </div>
+        <div class="card">
+          <p class="kv"><span data-gu="સરનામું" data-en="Address">સરનામું</span>
+            <span data-gu="પ્લોટ નં. 34, હેપ્પી હોમ સોસાયટી, હાઇવે રોડ, સુરપુર, તા. ઈડર, સાબરકાંઠા, ઈડર, ગુજરાત 383430" data-en="Plot No. 34, Happy Home Society, Highway Road, Surpur, Ta. Idar, Sabarkantha, Idar, Gujarat 383430, India">પ્લોટ નં. 34, હેપ્પી હોમ સોસાયટી, હાઇવે રોડ, સુરપુર, તા. ઈડર, સબરકાંઠા, ઈડર, ગુજરાત 383430</span></p>
+          <p class="kv"><span data-gu="GSTIN" data-en="GSTIN">GSTIN</span>24ALKPM4672P1ZF</p>
+          <p class="kv"><span data-gu="બિઝનેસ" data-en="Business">બિઝનેસ</span>
+            <span data-gu="હોનેસ્ટ એન્ટરપ્રાઇઝ" data-en="Honest Enterprise">હોનેસ્ટ એન્ટરપ્રાઇઝ</span></p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="row">
+      <div>
+        <strong data-gu="હોનેસ્ટ એન્ટરપ્રાઇઝ" data-en="Honest Enterprise">હોનેસ્ટ એન્ટરપ્રાઇઝ</strong><br>
+        <span data-gu="વાહન ટેક્સ ફાઇલિંગ સેવા" data-en="Vehicle tax filing service">વાહન ટેક્સ ફાઇલિંગ સેવા</span>
+      </div>
+      <div class="links">
+        <!-- જ્યારે સર્વર live થાય, આ ત્રણ લિંક તમારા api ડોમેન સાથે મેળ ખાતી હોવી જોઈએ -->
+        <a href="https://api.vehicletax.in/privacy" data-gu="પ્રાઇવસી પોલિસી" data-en="Privacy Policy">પ્રાઇવસી પોલિસી</a>
+        <a href="https://api.vehicletax.in/refund" data-gu="રિફંડ પોલિસી" data-en="Refund Policy">રિફંડ પોલિસી</a>
+        <a href="https://api.vehicletax.in/terms" data-gu="સેવાની શરતો" data-en="Terms of Service">સેવાની શરતો</a>
+      </div>
+    </div>
+    <p class="fine"
+       data-gu="અમે ખાનગી ટેક્સ ફાઇલિંગ સેવા છીએ. અમે સરકારી વિભાગ નથી અને આ સાઇટ કોઈ સરકારી સંસ્થાને રજૂ કરતી નથી. સરકારી રસીદ પરિવહન વિભાગ દ્વારા અલગથી આપવામાં આવે છે. GSTIN 24ALKPM4672P1ZF · પ્લોટ નં. 34, હેપ્પી હોમ સોસાયટી, હાઇવે રોડ, સુરપુર, તા. ઈડર, સબરકાંઠા, ઈડર, ગુજરાત 383430 · +91 95107 78551"
+       data-en="We are a private tax filing service. We are not a government department and this site does not represent any government entity. The government receipt is issued separately by the transport department. GSTIN 24ALKPM4672P1ZF · Plot No. 34, Happy Home Society, Highway Road, Surpur, Ta. Idar, Sabarkantha, Idar, Gujarat 383430 · +91 95107 78551">
+      અમે ખાનગી ટેક્સ ફાઇલિંગ સેવા છીએ. અમે સરકારી વિભાગ નથી અને આ સાઇટ કોઈ સરકારી સંસ્થાને રજૂ કરતી નથી. સરકારી રસીદ પરિવહન વિભાગ દ્વારા અલગથી આપવામાં આવે છે. GSTIN 24ALKPM4672P1ZF · પ્લોટ નં. 34, હેપ્પી હોમ સોસાયટી, હાઇવે રોડ, સુરપુર, તા. ઈડર, સબરકાંઠા, ઈડર, ગુજરાત 383430 · +91 95107 78551
+    </p>
+  </div>
+</footer>
+
+<script>
+  (function () {
+    var lang = 'gu';
+    var btn = document.getElementById('langBtn');
+    function apply(next) {
+      lang = next;
+      document.documentElement.lang = lang;
+      document.querySelectorAll('[data-gu][data-en]').forEach(function (el) {
+        var text = el.getAttribute('data-' + lang);
+        if (text) el.textContent = text;
+      });
+      btn.textContent = lang === 'gu' ? 'EN' : 'ગુજરાતી';
+    }
+    btn.addEventListener('click', function () { apply(lang === 'gu' ? 'en' : 'gu'); });
+  })();
+</script>
+</body>
+</html>
